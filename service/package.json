@@ -1,0 +1,7 @@
+{
+  "name": "com.corporaljackie.tv.engine",
+  "version": "0.1.0",
+  "description": "Starts and stops Corporal Jackie's torrent engine on the TV",
+  "main": "index.js",
+  "license": "GPL-3.0-only"
+}

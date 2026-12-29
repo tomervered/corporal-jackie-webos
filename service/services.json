@@ -1,0 +1,10 @@
+{
+  "id": "com.corporaljackie.tv.engine",
+  "description": "Corporal Jackie torrent engine",
+  "services": [
+    {
+      "name": "com.corporaljackie.tv.engine",
+      "description": "Starts the torrent engine for the app"
+    }
+  ]
+}

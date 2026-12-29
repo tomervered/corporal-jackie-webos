@@ -1,0 +1,10 @@
+{
+  "name": "corporal-jackie-webos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Corporal Jackie for LG TVs, with its own torrent engine",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "test:service": "node --test tests/service.test.mjs"
+  }
+}
